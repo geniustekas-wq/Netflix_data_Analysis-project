@@ -17,3 +17,5 @@ Dataset
 - The data for this project is sourced from the Kaggle dataset:
   
 - **[Dataset Link]** (https://www.kaggle.com/datasets/shivamb/netflix-shows?resource=download)
+
+![netflix-background-image](https://github.com/geniustekas-wq/Netflix_data_Analysis-project/blob/main/netflix-logo-on-a-black-background-desktop-wallpaper-preview.jpg)
